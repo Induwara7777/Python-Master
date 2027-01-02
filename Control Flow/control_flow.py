@@ -1,10 +1,22 @@
-# Python Control Flow
+# Python control flow
+# Simple Login System using if / else statement
 
-# If, Elif and Else
+#Databse of users
+users ={
 
-age = int(input("Enter your age: "))
+          "Induwara" : "Induwara@2007",
+          "Chamila" : "Amma@197978",
+          "Nivindu" : "Nivi@0000!"
 
-if age >= 18:
-    print("You are an adult")
-else:
-    print("You are a minor")
+}
+
+username = input("Enter the Username: ")
+password = input(str("Enter the password: "))
+
+if username in users:
+   if users[username] == password:
+      print(f"Welocome to { username } Dashboard")
+   else:
+      print("Wrong Password")
+else: 
+      print("Incorrect username")
